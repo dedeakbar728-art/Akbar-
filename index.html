@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KREDO | Premium Apparel & Footwear</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1a1a1a; }
+        ::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #818cf8; }
+
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+
+        /* Overlay text utility */
+        .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#4f46e5', // Indigo
+                        dark: '#111111',
+                        darker: '#0a0a0a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-gray-100 font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-darker/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0">
+                    <h1 class="text-3xl font-extrabold tracking-widest text-white">KRE<span class="text-brand">DO</span></h1>
+                </div>
+
+                <div class="hidden md:flex space-x-8">
+                    <a href="#new" class="text-gray-300 hover:text-white transition font-medium tracking-wide">Terbaru</a>
+                    <a href="#baju" class="text-gray-300 hover:text-white transition font-medium tracking-wide">Baju</a>
+                    <a href="#sepatu" class="text-gray-300 hover:text-white transition font-medium tracking-wide">Sepatu</a>
+                    <a href="#" class="text-gray-300 hover:text-white transition font-medium tracking-wide">Sale</a>
+                </div>
+
+                <div class="flex items-center space-x-6 text-gray-300">
+                    <button class="hover:text-brand transition"><i class="fas fa-search text-lg"></i></button>
+                    <button class="hover:text-brand transition"><i class="fas fa-user text-lg"></i></button>
+                    <button class="hover:text-brand transition relative">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                        <span class="absolute -top-2 -right-3 bg-brand text-white text-xs rounded-full h-5 w-5 flex items-center justify-center font-bold">2</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <video autoplay loop muted playsinline class="absolute z-10 w-auto min-w-full min-h-full max-w-none object-cover">
+            <source src="https://player.vimeo.com/external/494291176.sd.mp4?s=75908f519445163155799a7109265691079d8b37&profile_id=164&oauth_token_id=57447761" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="absolute z-20 inset-0 bg-black/60"></div>
+
+        <div class="relative z-30 text-center px-4 Text-shadow">
+            <p class="text-brand font-bold tracking-widest uppercase mb-3">Streetwear Culture</p>
+            <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">Define Your <br> Own Style.</h2>
+            <p class="text-xl text-gray-200 mb-10 max-w-2xl mx-auto">Jelajahi koleksi baju dan sepatu premium yang dirancang untuk kenyamanan dan rasa percaya diri maksimal.</p>
+            <div class="flex gap-4 justify-center">
+                <a href="#baju" class="bg-brand hover:bg-white hover:text-dark text-white font-bold py-4 px-10 rounded-full transition duration-300 transform hover:scale-105 tracking-wide">
+                    Belanja Baju
+                </a>
+                <a href="#sepatu" class="bg-transparent border-2 border-white hover:bg-white hover:text-dark text-white font-bold py-4 px-10 rounded-full transition duration-300 tracking-wide">
+                    Cari Sepatu
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute z-30 bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#new" class="text-white/70 hover:text-white"><i class="fas fa-chevron-down text-3xl"></i></a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-24">
+
+        <section id="baju">
+            <div class="flex items-center justify-between mb-12 border-b border-gray-800 pb-6">
+                <h3 class="text-4xl font-bold text-white tracking-tight">Koleksi <span class="text-brand">Baju</span></h3>
+                <a href="#" class="text-brand hover:text-white transition font-medium">Lihat Semua <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5 relative">
+                        <img src="https://images.unsplash.com/photo-1576566165377-38114938d22c?q=80&w=600&auto=format&fit=crop" alt="Kaos Urban" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">HOT</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Urban Explorer Oversize T-Shirt</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Kaos cotton combed 24s premium dengan sablon plastisol tahan lama.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 249.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5">
+                        <img src="https://images.unsplash.com/photo-1521577352947-9bb58764b69a?q=80&w=600&auto=format&fit=crop" alt="Hoodie Tech" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Cyber-Tech Pullover Hoodie</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Hoodie fleece tebal dengan detail reflektif untuk gaya malam hari.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 499.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+                
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=600&auto=format&fit=crop" alt="Kemeja Flanel" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Classic Plaid Flannel Shirt</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Kemeja flanel lembut dengan motif kotak klasik, cocok untuk layer.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 379.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=600&auto=format&fit=crop" alt="Kemeja Putih" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Minimalist Oxford Shirt</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Kemeja oxford putih bersih untuk tampilan semi-formal yang tajam.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 350.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="relative rounded-3xl h-64 flex items-center justify-center overflow-hidden my-20">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1600&auto=format&fit=crop" alt="Shop Background" class="absolute inset-0 w-full h-full object-cover opacity-30">
+            <div class="relative z-10 text-center">
+                <h4 class="text-4xl font-bold text-white mb-4 text-shadow">Anggota Baru Diskon 20%</h4>
+                <p class="text-gray-200 mb-6 text-shadow">Daftar sekarang dan dapatkan potongan harga untuk potongan pertama Anda.</p>
+                <button class="bg-white text-dark font-bold py-3 px-8 rounded-full hover:bg-brand hover:text-white transition">Gabung KREDO Club</button>
+            </div>
+        </div>
+
+        <section id="sepatu">
+            <div class="flex items-center justify-between mb-12 border-b border-gray-800 pb-6">
+                <h3 class="text-4xl font-bold text-white tracking-tight">Koleksi <span class="text-brand">Sepatu</span></h3>
+                <a href="#" class="text-brand hover:text-white transition font-medium">Lihat Semua <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5 bg-gray-800 flex items-center justify-center p-4">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=600&auto=format&fit=crop" alt="Sneaker Putih" class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500 group-hover:rotate-[-5deg]">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Apex Drift Street Sneaker</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Sneaker ringan dengan teknologi *boost foam* untuk kenyamanan seharian.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 899.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5 bg-gray-800 flex items-center justify-center p-4">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" alt="Sneaker Merah" class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500 group-hover:rotate-[-5deg]">
+                        <span class="absolute top-3 right-3 bg-brand text-white text-xs font-bold px-3 py-1 rounded-full">TERLARIS</span>
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Velocita Fire Running Shoes</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Sepatu lari berperforma tinggi dengan desain warna merah menyala.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 1.250.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                 <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5 bg-gray-800 flex items-center justify-center p-4">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=600&auto=format&fit=crop" alt="Sneaker Hijau" class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500 group-hover:rotate-[-5deg]">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Echo Neon Volt Trainers</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Gaya retro-futuristik dengan warna hijau neon yang mencolok.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 950.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+                <div class="bg-darker rounded-2xl p-4 group border border-gray-900 hover:border-brand/50 transition-all duration-300 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="aspect-square w-full rounded-xl overflow-hidden mb-5 bg-gray-800 flex items-center justify-center p-4">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=600&auto=format&fit=crop" alt="Sneaker Warna-warni" class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500 group-hover:rotate-[-5deg]">
+                    </div>
+                    <h4 class="text-xl font-semibold text-white mb-2 truncate group-hover:text-brand">Chroma Pop High-Top</h4>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Sepatu *high-top* kanvas dengan perpaduan warna-warni yang artistik.</p>
+                    <div class="flex justify-between items-center mt-auto">
+                        <p class="text-2xl font-bold text-white">Rp 780.000</p>
+                        <button class="bg-white/10 hover:bg-brand text-white p-3 rounded-xl transition"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-darker border-t border-gray-800 py-16 mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 text-gray-400">
+            <div class="space-y-4">
+                <h1 class="text-3xl font-extrabold text-white">KRE<span class="text-brand">DO</span></h1>
+                <p class="text-sm">Toko online terpercaya untuk fashion urban premium sejak 2024.</p>
+                <div class="flex space-x-5 text-lg">
+                    <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <h5 class="font-bold text-white mb-4">Navigasi</h5>
+                <a href="#new" class="block hover:text-brand">Produk Terbaru</a>
+                <a href="#baju" class="block hover:text-brand">Koleksi Baju</a>
+                <a href="#sepatu" class="block hover:text-brand">Koleksi Sepatu</a>
+            </div>
+            <div class="space-y-3">
+                <h5 class="font-bold text-white mb-4">Layanan</h5>
+                <a href="#" class="block hover:text-brand">Lacak Pesanan</a>
+                <a href="#" class="block hover:text-brand">Kebijakan Pengembalian</a>
+                <a href="#" class="block hover:text-brand">FAQ</a>
+            </div>
+            <div class="space-y-3">
+                <h5 class="font-bold text-white mb-4">Kontak</h5>
+                <p><i class="fas fa-envelope mr-2"></i> support@kredo.id</p>
+                <p><i class="fas fa-phone mr-2"></i> +62 812 3456 789</p>
+                <p><i class="fas fa-map-marker-alt mr-2"></i> Jakarta, Indonesia</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-600">
+            &copy; 2024 KREDO Store. All rights reserved. Built with style.
+        </div>
+    </footer>
+
+</body>
+</html>
